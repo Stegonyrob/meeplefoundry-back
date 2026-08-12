@@ -1,7 +1,7 @@
 from datetime import datetime
 from sqlalchemy import Column, Integer, String, Text, DateTime, ForeignKey
 from sqlalchemy.orm import relationship
-from forge_api.infrastructure.db.init import db
+from infrastructure.db.init import db
 
 class AIChatMessageEntity(db.Model):
     __tablename__ = 'ai_chat_messages'

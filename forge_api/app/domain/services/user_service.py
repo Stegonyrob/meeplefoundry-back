@@ -1,6 +1,6 @@
-from domain.entities.user import UserEntity
-from application.ports.user_repository_port import UserRepositoryPort
-from application.schemas.user_schema import UserCreate
+from app.domain.entities.user import UserEntity
+from app.domain.schemas.user_schema import UserCreate
+from app.application.ports.user_repository_port import UserRepositoryPort
 
 class UserService:
     def __init__(self, user_repository: UserRepositoryPort):

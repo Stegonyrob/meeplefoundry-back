@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: forge_api
-Version: 1.0.0
-Requires-Dist: fastapi
-Requires-Dist: uvicorn
-Requires-Dist: sqlalchemy
-Requires-Dist: pydantic
-Requires-Dist: pydantic-settings
