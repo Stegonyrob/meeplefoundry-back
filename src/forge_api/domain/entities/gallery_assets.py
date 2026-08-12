@@ -1,6 +1,6 @@
 from sqlalchemy import Column, String, Integer, Float, ForeignKey
 from sqlalchemy.orm import relationship
-from infrastructure.db.init import db
+from forge_api.infrastructure.db.init import db
 
 class GalleryAssetEntity(db.Model):
     __tablename__ = 'gallery_assets'

@@ -1,7 +1,7 @@
 from datetime import datetime
 from sqlalchemy import Column, String, Float, DateTime
 from sqlalchemy.orm import relationship
-from infrastructure.db.init import db # O tu archivo de base de datos base
+from forge_api.infrastructure.db.init import db # O tu archivo de base de datos base
 
 class GameEntity(db.Model):
     __tablename__ = 'games'
